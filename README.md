@@ -1,19 +1,30 @@
-# hr-kpi-dashboard
+# HR KPI Dashboard
 
-HR and recruiting KPI dashboard built from operational data at Bafing S.A.C., Lima (2021–2025).
+Reporting structure based on my HR KPI work at Bafing S.A.C. in Lima, where I built the HR function from scratch for 150+ people as HR Lead, from January 2022 to March 2025.
 
-At Bafing I owned the full HR reporting cycle — Power BI dashboards tracking 8 departmental KPIs, monthly compliance reports for CEO and Board, and recruitment tracking across 4 concurrent hospital infrastructure projects. This dashboard reproduces that reporting structure with simulated data.
+**All data in this demo is simulated to protect company information. Figures shown are illustrative and do not represent Bafing results.**
 
-**Live:** [andresribla1-art.github.io/hr-kpi-dashboard/dashboard.html](https://andresribla1-art.github.io/hr-kpi-dashboard/dashboard.html)
+**Live demo:** https://andresribla1-art.github.io/hr-kpi-dashboard/dashboard.html
 
----
+## What is real and what is simulated
 
-**What it tracks**
+Real: the reporting structure. Eight departmental KPIs, monthly compliance reporting for management, recruitment tracking and ISO 27001 and ISO 20000 audit cycles, which closed without nonconformities. In the company this reporting ran in Power BI.
 
-- Departmental KPI compliance across 8 areas (SOC, NOC, HR, ISO, Training, Recruitment, Workforce Planning, Project Delivery)
-- Recruitment activity for 4 hospital infrastructure projects — 47 roles filled over 3 years
-- Core HR metrics: time-to-hire, retention rate, payroll accuracy, training completion
+Simulated: every value, project name and trend in the demo. They exist to show the layout and the KPI definitions, not to claim results.
 
-**Stack:** HTML · CSS · no dependencies
+## KPI definitions
 
-**Author:** Felix Rios Blanco · [linkedin.com/in/frios05](https://linkedin.com/in/frios05)
+- Departmental KPI compliance: share of the 8 departmental KPIs meeting their monthly target.
+- Time to hire: days from approved vacancy to signed contract.
+- Training completion: share of required training completed before the ISO audit cycle.
+- Compliance incidents: open findings from internal and external audits.
+
+## Stack
+
+HTML and CSS, no dependencies. The demo is a static rebuild of the reporting view, not the original Power BI file.
+
+## My role
+
+Product and reporting design, KPI definitions and data rules. Implementation with AI assistance, verified against the reporting structure I ran.
+
+Felix Rios · https://www.linkedin.com/in/frios05
