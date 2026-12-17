@@ -1,5 +1,8 @@
 # HR KPI Dashboard
 
+
+![HR operations dashboard with simulated data](docs/hr-dashboard.png)
+
 Reporting structure based on my HR KPI work at Bafing S.A.C. in Lima, where I built the HR function from scratch for 150+ people as HR Lead, from January 2022 to March 2025.
 
 **All data in this demo is simulated to protect company information. Figures shown are illustrative and do not represent Bafing results.**
